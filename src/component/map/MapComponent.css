@@ -1,0 +1,5 @@
+.map-container {
+  max-width: 1200px;
+  overflow: hidden;
+  height: 400px;
+}
