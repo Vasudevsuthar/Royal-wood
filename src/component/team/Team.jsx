@@ -1,69 +1,80 @@
 import React from "react";
 import "./Team.css";
 
-const teamMembers = [
+const processSteps = [
   {
-    name: "ANDREY NAZAROV",
-    position: "General Director of the Studio, Co-founder",
-    email: "a.nazarov@togyteak.ru",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "01",
+    title: "Consultation & Requirement Analysis",
+    description: "We begin by understanding your needs, design preferences, functional requirements, and budget. Whether you're an architect sharing blueprints or a homeowner with ideas, we listen carefully."
   },
   {
-    name: "ANDREY FEDOTOV",
-    position: "Studio Development Director, Co-founder",
-    email: "a.f@togyteak.ru",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "02",
+    title: "Design Coordination & Planning",
+    description: "Our team collaborates with you or your designer to finalize designs, select materials, and plan the execution. We provide technical inputs and suggestions to optimize functionality and aesthetics."
   },
   {
-    name: "DMITRY TIKHOMIROV",
-    position: "General Director of the factory",
-    email: "d.tikhomirov@togyteak.ru",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "03",
+    title: "Quotation & Approval",
+    description: "Based on the finalized design and material selections, we provide a detailed, transparent quotation. Once approved, we prepare a comprehensive project timeline."
   },
   {
-    name: "MIKHAIL MAKARYCHEV",
-    position: "Technical Director of the factory",
-    email: "m.makarychev@togyteak.ru",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "04",
+    title: "Material Procurement",
+    description: "We source premium quality materials as per specifications. Our quality checks ensure only the best materials enter our workshop."
   },
   {
-    name: "IRINA MASLENKOVA",
-    position: "Chief Financial Officer (CFO)",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "05",
+    title: "Manufacturing & Craftsmanship",
+    description: "Our skilled craftsmen and modern machinery work in harmony to create your furniture and interior elements with precision and care. Every piece undergoes quality inspection."
   },
   {
-    name: "TIMUR EVKO",
-    position: "Head of the technological department of the factory",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "06",
+    title: "On-Site Installation",
+    description: "Our experienced installation team ensures perfect fitting, alignment, and finishing. We handle all on-site carpentry work professionally and efficiently."
   },
   {
-    name: "DENIS SAPRONOV",
-    position: "Leading designer",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "07",
+    title: "Final Inspection & Handover",
+    description: "We conduct a thorough inspection with you, address any final touches, and hand over the completed project. Your satisfaction is our success."
   },
   {
-    name: "NATALIA GOLYSHKOVA",
-    position: "Project Manager",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvqzyx_zoi6q2c0Gd1XnE7wysD9PGOLe3-A&s"
+    step: "08",
+    title: "After-Sales Support",
+    description: "Our relationship doesn't end at handover. We provide warranty support and are always available for any assistance you may need."
   }
 ];
 
-const Team = () => {
+const ProcessPage = () => {
   return (
-    <section className="team-section">
-      <h2 className="team-title">TEAM</h2>
-      <div className="team-grid">
-        {teamMembers.map((member, index) => (
-          <div className="team-card" key={index}>
-            <img src={member.img} alt={member.name} className="team-image" />
-            <h3 className="team-name">{member.name}</h3>
-            <p className="team-position">{member.position}</p>
-            {member.email && <p className="team-email">{member.email}</p>}
-          </div>
-        ))}
+    <section className="process-page">
+      <div className="process-header">
+        <h3 className="process-subtitle">OUR WORK PROCESS</h3>
+        <h1 className="process-title">From Concept to Completion</h1>
+        <p className="process-tagline">
+          A systematic approach to delivering exceptional furniture solutions
+        </p>
+      </div>
+
+      <div className="process-container">
+        <div className="process-steps">
+          {processSteps.map((step, index) => (
+            <div className="process-step" key={index}>
+              <div className="step-left">
+                <div className="step-number">{step.step}</div>
+                <div className="step-connector"></div>
+              </div>
+              <div className="step-right">
+                <div className="step-card">
+                  <h3 className="step-title">{step.title}</h3>
+                  <p className="step-description">{step.description}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
 };
 
-export default Team;
+export default ProcessPage;

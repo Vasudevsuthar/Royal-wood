@@ -79,7 +79,7 @@ const Header = () => {
       <header className={`header ${isScrolled ? "scrolled" : ""}`}>
         <div className="header-container">
           <Link to="/" className="header-logo" onClick={closeMenu}>
-            Vj Suthar
+            Raj Furnitures
           </Link>
 
           <nav className="header-nav">

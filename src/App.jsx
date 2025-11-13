@@ -2,7 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import Home from "./component/Home";
 import Projects from "./component/projects/Projects";
 import OurServices from "./component/ourServices/OurServices";
-import Design from "./component/design/design";
+import Design from "./component/design/Design";
 import Reviews from "./component/review/Reviews";
 import ChatButton from "./component/chatButton/ChatButton"
 

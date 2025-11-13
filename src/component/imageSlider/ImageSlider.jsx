@@ -5,15 +5,18 @@ const ImageSlider = () => {
   const slides = [
     {
       image: 'https://www.lakdi.com/cdn/shop/articles/modern-interior-design.jpg?v=1710158076&width=900',
-      text: 'YOUR PERSONAL FURNITURE STUDIO'
+      title: 'Crafting Timeless Interiors with Generational Excellence',
+      subTitle: 'Premium Custom Furniture & Complete Interior Solutions for Residential, Commercial & Hospitality Projects across Pune, Mumbai & Pan India'
     },
     {
       image: 'https://media.designcafe.com/wp-content/uploads/2022/07/15170350/luxury-home-design-on-budget.jpg',
-      text: 'YOUR PERSONAL FURNITURE STUDIO'
+      title: 'Crafting Timeless Interiors with Generational Excellence',
+      subTitle: 'Premium Custom Furniture & Complete Interior Solutions for Residential, Commercial & Hospitality Projects across Pune, Mumbai & Pan India'
     },
     {
       image: 'https://www.rennovate.co.in/wp-content/uploads/2024/09/Renovate008-1.png',
-      text: 'YOUR PERSONAL FURNITURE STUDIO'
+      title: 'Crafting Timeless Interiors with Generational Excellence',
+      subTitle: 'Premium Custom Furniture & Complete Interior Solutions for Residential, Commercial & Hospitality Projects across Pune, Mumbai & Pan India'
     }
   ];
 
@@ -48,13 +51,13 @@ const ImageSlider = () => {
             className="slide-image"
           />
           <div className="slide-content">
-            <h1>{slide.text}</h1>
-            <button className="consultation-btn">GET A CONSULTATION</button>
+            <h1>{slide.title}</h1>
+            <p className="slide-subtitle">{slide.subTitle}</p>
+            <button className="consultation-btn">Get Quote | View Portfolio</button>
           </div>
         </div>
       ))}
       
-      {/* Navigation arrows */}
       <button className="slider-arrow prev" onClick={prevSlide}>
         &lt;
       </button>
@@ -62,7 +65,6 @@ const ImageSlider = () => {
         &gt;
       </button>
       
-      {/* Navigation dots */}
       <div className="slider-dots">
         {slides.map((_, index) => (
           <span 

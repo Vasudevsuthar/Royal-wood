@@ -1,115 +1,183 @@
-.your-choice-section {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  background-color: black;
-  color: white;
-  padding: 80px 140px;
-  font-family: 'Helvetica Neue', sans-serif;
-  flex-wrap: wrap;
+.values-banner {
+  background-color: #0d0d0d;
+  color: #f8f8f8;
+  padding: 80px 120px;
+  font-family: 'Poppins', sans-serif;
 }
 
-.features-list {
+.values-header {
+  text-align: center;
+  margin-bottom: 60px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.values-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: #c19a6b;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.values-title {
+  font-size: 3.2rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 10px 0;
+  color: #fff;
+}
+
+.values-desc {
+  font-size: 1.1rem;
+  color: #d3d3d3;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.values-content {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
+}
+
+.values-right {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
   gap: 30px;
-  flex: 1;
-  max-width: 50%;
+  max-width: 1200px;
 }
 
-.feature-item {
+.value-item {
   display: flex;
   align-items: flex-start;
   gap: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 25px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
 }
 
-.feature-number {
-  font-size: 2rem;
+.value-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transform: translateY(-3px);
+}
+
+.value-number {
+  font-size: 1.6rem;
   font-weight: 300;
-  color: white;
+  color: #c19a6b;
+  min-width: 45px;
 }
 
-.feature-text {
-  font-size: 0.8rem;
-  font-weight: 300;
-  text-transform: uppercase;
-  line-height: 1.4;
-  color: white;
+.value-heading {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #fff;
 }
 
-.your-choice-right {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  flex: 1;
-  max-width: 50%;
-  padding-top: 40px;
-  text-align: center;
+.value-text {
+  font-size: 0.95rem;
+  color: #ccc;
+  line-height: 1.6;
 }
 
-.your-choice-title {
-  font-size: 4rem;
-  font-weight: 200;
-  letter-spacing: 5px;
-  margin: 0;
-}
-
-.review-button {
-  margin-top: 40px;
-  padding: 15px 40px;
-  font-size: 1rem;
-  color: white;
-  background: transparent;
-  border: 2px solid white;
-  border-radius: 40px;
-  cursor: pointer;
-  transition: background 0.3s ease, color 0.3s ease;
-}
-
-.review-button:hover {
-  background: white;
-  color: black;
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1200px) {
+  .values-right {
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  }
 }
 
 @media (max-width: 1024px) {
-  .your-choice-section {
+  .values-banner {
     padding: 60px 60px;
-    flex-direction: column;
-    align-items: center;
   }
-
-  .features-list, .your-choice-right {
-    max-width: 100%;
-    flex: unset;
-    padding-top: 20px;
+  
+  .values-title {
+    font-size: 2.8rem;
   }
+  
+  .values-right {
+    grid-template-columns: 1fr;
+    max-width: 800px;
+  }
+}
 
-  .your-choice-title {
-    font-size: 3rem;
+@media (max-width: 768px) {
+  .values-banner {
+    padding: 50px 40px;
+  }
+  
+  .values-title {
+    font-size: 2.4rem;
+  }
+  
+  .values-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .values-right {
+    grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 600px) {
-  .your-choice-section {
+  .values-banner {
     padding: 40px 20px;
   }
-
-  .feature-number {
-    font-size: 1.5rem;
+  
+  .values-title {
+    font-size: 2rem;
   }
-
-  .feature-text {
-    font-size: 0.75rem;
-  }
-
-  .your-choice-title {
-    font-size: 2.5rem;
+  
+  .values-subtitle {
+    font-size: 1rem;
     letter-spacing: 2px;
   }
-
-  .review-button {
-    padding: 12px 30px;
+  
+  .value-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  
+  .value-number {
+    font-size: 1.4rem;
+  }
+  
+  .value-heading {
+    font-size: 1.1rem;
+  }
+  
+  .value-text {
     font-size: 0.9rem;
+  }
+  
+  .values-right {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .values-banner {
+    padding: 30px 15px;
+  }
+  
+  .values-title {
+    font-size: 1.8rem;
+  }
+  
+  .values-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .values-desc {
+    font-size: 1rem;
   }
 }
